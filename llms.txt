@@ -1,0 +1,27 @@
+# Shiv Kiran Bagathi
+
+> CS grad student at Georgia Tech. Undergrad in CS at IIT Bombay. Interested in programming language optimization for large language models.
+
+## About
+
+Shiv works on compilers, IR design, and systems-level optimization for LLMs. Previously built AI and ADAS systems at Jaguar Land Rover (2024-2026) and interned at D. E. Shaw (2023). Open to research collaborations, co-founding, and interesting problems.
+
+## Pages
+
+- [Home](https://shivbagathi.github.io/)
+- [Blog](https://shivbagathi.github.io/blog/)
+- [Resume](https://shivbagathi.github.io/Resume_Academic.pdf)
+
+## Projects
+
+- ScalaF: Static analysis engine for Scala — detects imperative anti-patterns and refactors to functional/parallel code. Published at Scala Workshop 2025 (SPLASH/ICFP). [Paper](https://2025.workshop.scala-lang.org/details/scala-2025/10/ScalaF-Functional-Refactoring-Suggestions-for-Scala) | [Code](https://github.com/Shiv-Kiran/scalaf)
+- Ransomware Early Detection: Optimal stopping via PPO + BiLSTM on API call sequences.
+- Localization & SIL Testing: Factor graph optimization and deterministic SIL validation for autonomous systems (JLR).
+
+## Contact
+
+- Email: bshivkiran120602@gmail.com
+- GitHub: https://github.com/Shiv-Kiran
+- LinkedIn: https://linkedin.com/in/shiv-kiran-b-b07900217
+- X: https://x.com/ShivK_1206
+- Letterboxd: https://letterboxd.com/shivkiran
